@@ -994,18 +994,30 @@
    "canc": false
   },
   {
-   "as": null,
+   "as": 0,
    "away": "LYON S.LUCIA",
    "date": "2026-11-28",
    "home": "Americano FC",
-   "hs": null,
+   "hs": 2,
    "id": "alwsc92",
    "local": "STA LUCIA",
-   "scorers": [],
+   "scorers": [
+    {
+     "name": "Bolt",
+     "team": "Americano FC",
+     "goals": 1
+    },
+    {
+     "name": "Rafael",
+     "team": "Americano FC",
+     "goals": 1
+    }
+   ],
    "time": "",
    "posts": [
     "jogo_28_nov.png"
-   ]
+   ],
+   "canc": false
   },
   {
    "as": null,
