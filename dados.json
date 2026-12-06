@@ -1020,15 +1020,42 @@
    "canc": false
   },
   {
-   "as": null,
-   "away": "TUPI FC",
+   "as": 0,
+   "away": "HUUURAP",
    "date": "2026-12-05",
    "home": "Americano FC",
-   "hs": null,
+   "hs": 9,
    "id": "8djb2je",
    "local": "AFC",
-   "scorers": [],
-   "time": ""
+   "scorers": [
+    {
+     "name": "Bolt",
+     "team": "Americano FC",
+     "goals": 3
+    },
+    {
+     "name": "Rafael",
+     "team": "Americano FC",
+     "goals": 2
+    },
+    {
+     "name": "Ferrugem",
+     "team": "Americano FC",
+     "goals": 2
+    },
+    {
+     "name": "Cowboy",
+     "team": "Americano FC",
+     "goals": 1
+    },
+    {
+     "name": "Zé Braga",
+     "team": "Americano FC",
+     "goals": 1
+    }
+   ],
+   "time": "",
+   "canc": false
   },
   {
    "as": null,
